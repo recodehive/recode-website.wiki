@@ -8,6 +8,7 @@ HTML elements and tags are the building blocks of HTML pages. Elements define th
 HTML elements are the basic building blocks of an HTML page. They define the structure and content of the web page and are enclosed in opening and closing tags. Each element can contain text, other elements, or both.
 
 Here is an example of an HTML element:
+![image](https://github.com/user-attachments/assets/ca83f617-0617-4e99-a3cd-b2015f813f07)
 
 ```html title="index.html"
 <p>This is a paragraph element.</p>
@@ -27,6 +28,7 @@ HTML elements can be nested inside each other to create a hierarchical structure
 In this example, the `<div>` element contains an `<h1>` heading element and a `<p>` paragraph element.
 
 <AdsComponent />
+![image](https://github.com/user-attachments/assets/74734357-b9d9-4538-b3c5-9b90206a2a20)
 
 :::tip
 ### Visual Representation of HTML Elements
