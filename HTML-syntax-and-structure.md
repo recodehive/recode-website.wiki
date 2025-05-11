@@ -113,6 +113,7 @@ graph TD
 ```
 
 ### Browser Rendering
+![image](https://github.com/user-attachments/assets/0f6a81c3-607f-437f-b445-89641fc65df3)
 
 When the above HTML code is rendered in a browser, it will display the following content:
 
