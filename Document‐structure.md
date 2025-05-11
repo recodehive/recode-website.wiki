@@ -1,11 +1,3 @@
----
-id: document-structure
-title: HTML Document Structure
-sidebar_label: Document Structure
-sidebar_position: 4
-tags: [html, web-development, document-structure]
-description: In this tutorial, you will learn about the structure of an HTML document and how to create a basic HTML document.
----
 
 An HTML document consists of several parts that define the structure and content of the web page. Understanding the structure of an HTML document is essential for creating well-formed and valid web pages. In this tutorial, you will learn about the structure of an HTML document and how to create a basic HTML document.
 
