@@ -1,12 +1,3 @@
----
-id: elements-and-tags
-title: HTML Elements and Tags
-sidebar_label: Elements and Tags
-sidebar_position: 2
-tags: [html, web-development, elements, tags]
-description: In this tutorial, you will learn about HTML elements and tags. HTML elements are the building blocks of HTML pages, and tags are used to define the structure of the content.
-keywords: [html, web development, elements, tags, html elements, html tags, html tutorial, html basics, web design, web pages, websites, html structure, html elements tutorial, html tags tutorial, html in 2024]
----
 
 HTML elements and tags are the building blocks of HTML pages. Elements define the structure and content of the web page, while tags are used to mark up the elements. In this tutorial, you will learn about HTML elements and tags and how they are used to create web pages.
 
