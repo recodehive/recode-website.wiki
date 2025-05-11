@@ -89,6 +89,9 @@ Now, let's visualize the web page created using the above HTML code:
 </>
 </BrowserWindow>
 
+![image](https://github.com/user-attachments/assets/3e32a96b-92aa-4698-bd74-1c9d354baf51)
+
+
 In this example, we have used HTML attributes like `src`, `alt`, `width`, `height`, `title`, `href`, and `target` to create a web page with an image and a link. The attribute values define the source URL, alternative text, dimensions, title, link URL, and link target for the elements.
 
 By using attributes and values effectively, you can create engaging and informative web pages that provide a rich user experience.
