@@ -2,7 +2,7 @@ Welcome to the recode-website wiki!
 
 # Docusaurus Documentation
 
-Welcome to the ** Docusaurus Documentation**! This guide is designed to help beginners and intermediate developers learn and master the core concepts of Docusaurus. Whether you're just starting out or need a quick refresher, this documentation has you covered.
+Welcome to the **Docusaurus Documentation**! This guide is designed to help beginners and intermediate developers learn and master the core concepts of Docusaurus. Whether you're just starting out or need a quick refresher, this documentation has you covered.
 
 ---
 
