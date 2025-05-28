@@ -1,5 +1,6 @@
+```
 <AdsComponent />
-
+```
 ![image](https://github.com/user-attachments/assets/6dcfd39b-6970-41cc-8ce6-07831b4d2c6b)
 
 
