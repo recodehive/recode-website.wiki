@@ -1,3 +1,9 @@
+When work with blog these few tabs are important
+
+![image](https://github.com/user-attachments/assets/63ec8811-e415-46f0-8406-0bec5a92c115)
+
+
+
 ![image](https://github.com/user-attachments/assets/0ecba692-cb33-4ff1-b966-27e11b9c9421)
 
 ![image](https://github.com/user-attachments/assets/3675455a-ba81-4edb-853d-65c6694ccde5)
