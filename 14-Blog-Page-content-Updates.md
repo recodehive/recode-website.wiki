@@ -46,3 +46,7 @@ description: "Learn how to get started with React by creating a new app using Vi
 ---
 ```
 ![image](https://github.com/user-attachments/assets/e1870ad4-46db-4ab8-9b8f-41dc40576c77)
+
+
+# Add author in author.yml file. 
+![image](https://github.com/user-attachments/assets/386f29bc-c9eb-4704-bc4e-6ec3f8448a8d)
