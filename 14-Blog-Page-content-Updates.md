@@ -11,3 +11,38 @@
 adding images in blog
 
 ![image](https://github.com/user-attachments/assets/81c3724c-116b-4dd7-afeb-d35d224cfb4e)
+
+
+## Hide Table of context & muliple Author
+![image](https://github.com/user-attachments/assets/b80fba66-5da7-496e-ad28-734cec4365ac)
+
+```
+---
+title: "What are backlinks, How to leverage them for SEO?"
+sidebar_label: Microservices
+authors: [dharshibalasubramaniyam, ajay-dhangar]
+tags: [microservices, springboot, mongodb]
+date: 2024-06-17
+hide_table_of_contents: true
+---
+```
+
+
+Single Author and table of content
+```
+---
+title: "Getting Started with React and "
+authors: [ajay-dhangar]
+tags:
+  [
+    React,
+    JavaScript,
+    User interfaces,
+    Library,
+ 
+  ]
+date: 2024-03-17 12:15:07
+description: "Learn how to get started with React by creating a new app using Vite. Follow the steps to set up your development environment and build your first React application."
+---
+```
+![image](https://github.com/user-attachments/assets/e1870ad4-46db-4ab8-9b8f-41dc40576c77)
