@@ -56,3 +56,9 @@ description: "Learn how to get started with React by creating a new app using Vi
 
 # Add author in author.yml file. 
 ![image](https://github.com/user-attachments/assets/386f29bc-c9eb-4704-bc4e-6ec3f8448a8d)
+
+This seperator is important
+![image](https://github.com/user-attachments/assets/ceb4e730-fa45-43a6-86ad-3c67b6ad1bb0)
+
+
+
