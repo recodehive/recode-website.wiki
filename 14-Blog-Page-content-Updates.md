@@ -97,22 +97,16 @@ npm start
 Step 9: You will be able to see your blog appearing here. 
 <img alt="image" src="https://github.com/user-attachments/assets/f3ed96c1-52e4-4ff8-a275-304c5edf9566" />
 
-
-Step 10: 
-
-
-
 <br>
 <br>
+##  Step 10: How to add images to the blog page. <br>
 
 
-
-
-## How to add more elements to the blog page. 
+##  Step 11: How to add more elements to the blog page. <br>
 This seperator is important
 ![image](https://github.com/user-attachments/assets/ceb4e730-fa45-43a6-86ad-3c67b6ad1bb0)
 
-
+<br>
 When work with blog these few tabs are important
 
 ![image](https://github.com/user-attachments/assets/63ec8811-e415-46f0-8406-0bec5a92c115)
@@ -127,6 +121,11 @@ When work with blog these few tabs are important
 
 <br>
 <br>
+
+
+
+
+
 
 # 📝 GitHub Blog Readability & SEO Review
 
