@@ -1,3 +1,10 @@
+Step 1: Always do git pull
+<img width="1108" height="438" alt="image" src="https://github.com/user-attachments/assets/cf94f338-de61-4ebb-bfd4-e509fd315bc2" />
+
+Step 2: 
+
+
+
 When work with blog these few tabs are important
 
 ![image](https://github.com/user-attachments/assets/63ec8811-e415-46f0-8406-0bec5a92c115)
