@@ -1,32 +1,51 @@
 Step 1: Always do git pull
-<img width="1542" height="812" alt="image" src="https://github.com/user-attachments/assets/2c0d96ae-ce39-4696-8801-a8aa858070a6" />
+<img alt="image" src="https://github.com/user-attachments/assets/2c0d96ae-ce39-4696-8801-a8aa858070a6" />
 
-Step 2: Make sure all screenshots are in the range of 1500 x 811 pixels, and name of the image should be proper: for example if it is GitHub installation
+Step 2: Make sure all screenshots are in the range of 1500 x 811 pixels, 
+
+and name of the image should be proper: for example if it is GitHub installation
 sample : github Installation setup
 
-Step 3: 
+Step 3: click on new folder from blog and name your blog name in short
+<img alt="image" src="https://github.com/user-attachments/assets/9b21605d-7c59-45e3-8828-61d70281a7ce" />
+
+Step 4: Click on again new folder and name it as "images"
+<img alt="image" src="https://github.com/user-attachments/assets/80476edd-9667-44e5-bcff-604ac9619516" />
+
+Step 5: click on the index.md
+<img  alt="image" src="https://github.com/user-attachments/assets/5842347d-d85b-4cf2-ad47-abc84f5c1e7f" />
+
+Step 6: Copy paste the below into the following index.md file.
+```
+---
+title: "GitHub CLI"
+authors: [sanjay-kv]
+sidebar_label: "GitHub CLI"
+tags: [GitHub, CLI, tech, updates]
+date: 2025-09-17
+
+description: add your decription here
+
+draft: false
+canonical_url:
+---
+
+# Heading goes in here
+
+Hey Starting of your blog
 
 
-
-When work with blog these few tabs are important
-
-![image](https://github.com/user-attachments/assets/63ec8811-e415-46f0-8406-0bec5a92c115)
+## What is?
 
 
+---
 
-![image](https://github.com/user-attachments/assets/0ecba692-cb33-4ff1-b966-27e11b9c9421)
+*The add final verdict*
 
-![image](https://github.com/user-attachments/assets/3675455a-ba81-4edb-853d-65c6694ccde5)
+<GiscusComments/>
+```
 
-
-![image](https://github.com/user-attachments/assets/ef044205-b7fd-4e4d-8369-8751b06f8658)
-
-![image](https://github.com/user-attachments/assets/86845e16-8409-4e05-87ec-20a98ac5755e)
-
-
-adding images in blog
-
-![image](https://github.com/user-attachments/assets/81c3724c-116b-4dd7-afeb-d35d224cfb4e)
+Step 7: Working witht the name of author if you are first time user need to change the name 
 
 
 ## Hide Table of context & muliple Author
@@ -67,9 +86,33 @@ description: "Learn how to get started with React by creating a new app using Vi
 # Add author in author.yml file. 
 ![image](https://github.com/user-attachments/assets/386f29bc-c9eb-4704-bc4e-6ec3f8448a8d)
 
+Step 8: 
+
+<br>
+<br>
+
+
+
+
+## How to add more elements to the blog page. 
 This seperator is important
 ![image](https://github.com/user-attachments/assets/ceb4e730-fa45-43a6-86ad-3c67b6ad1bb0)
 
+
+When work with blog these few tabs are important
+
+![image](https://github.com/user-attachments/assets/63ec8811-e415-46f0-8406-0bec5a92c115)
+
+![image](https://github.com/user-attachments/assets/0ecba692-cb33-4ff1-b966-27e11b9c9421)
+
+![image](https://github.com/user-attachments/assets/3675455a-ba81-4edb-853d-65c6694ccde5)
+
+![image](https://github.com/user-attachments/assets/ef044205-b7fd-4e4d-8369-8751b06f8658)
+
+![image](https://github.com/user-attachments/assets/86845e16-8409-4e05-87ec-20a98ac5755e)
+
+<br>
+<br>
 
 # 📝 GitHub Blog Readability & SEO Review
 
