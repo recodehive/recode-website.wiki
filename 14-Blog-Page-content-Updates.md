@@ -86,7 +86,21 @@ description: "Learn how to get started with React by creating a new app using Vi
 # Add author in author.yml file. 
 ![image](https://github.com/user-attachments/assets/386f29bc-c9eb-4704-bc4e-6ec3f8448a8d)
 
-Step 8: 
+Step 8: Run the local host to see the change locally 
+```
+npm run build
+npm start
+```
+<img alt="image" src="https://github.com/user-attachments/assets/8049d2b0-7b53-43ca-b5f5-f6fac6bbebbd" />
+
+
+Step 9: You will be able to see your blog appearing here. 
+<img alt="image" src="https://github.com/user-attachments/assets/f3ed96c1-52e4-4ff8-a275-304c5edf9566" />
+
+
+Step 10: 
+
+
 
 <br>
 <br>
