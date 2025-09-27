@@ -1,7 +1,10 @@
 Step 1: Always do git pull
-<img width="1108" height="438" alt="image" src="https://github.com/user-attachments/assets/cf94f338-de61-4ebb-bfd4-e509fd315bc2" />
+<img width="1542" height="812" alt="image" src="https://github.com/user-attachments/assets/2c0d96ae-ce39-4696-8801-a8aa858070a6" />
 
-Step 2: 
+Step 2: Make sure all screenshots are in the range of 1500 x 811 pixels, and name of the image should be proper: for example if it is GitHub installation
+sample : github Installation setup
+
+Step 3: 
 
 
 
