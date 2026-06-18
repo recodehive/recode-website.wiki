@@ -1,5 +1,11 @@
 How it's implemented:
 
+Leaderboard backend PR: https://github.com/recodehive/leaderboard/pull/1
+
+Leaderboard backend: https://github.com/recodehive/leaderboard
+
+changes in the Main repo: https://github.com/recodehive/recode-website/pull/1907
+
 Backend Cron Scraper: The Express backend runs a background scheduled cron job (every 2 hours) that scrapes public, unarchived organization repositories, filters for merged PRs matching the "recode" label, aggregates repository statistics, and counts discussions.
 Point & Streak Aggregation: Contributors are scored according to Recode rules (Level 1 = 10, Level 2 = 30, Level 3 = 50 points). Streaks are calculated based on active daily consecutive PR merge dates.
 
@@ -96,3 +102,13 @@ Returns the contributors array and legacy compatibility aliases.
     *   **Table:** Populated ranking rows, usernames, avatars, and badges.
     *   **Stats Cards:** Displayed correct community values.
     *   **PR Modal:** Clicking a row count badge successfully launched the PR List Modal with correct titles, URLs, and points.
+
+
+
+| File | Description |
+| ---- | ----------- |
+| docusaurus.config.ts | Adds `backendApiUrl` to browser-exposed config; (still) exposes `gitToken` via `customFields`. |
+| src/lib/statsProvider.tsx | Replaces client-side scraping pipeline with backend fetch + mapping into existing context state. |
+| src/services/githubService.ts | Removes org stats scraping/aggregation methods that are no longer used by the frontend. |
+
+
