@@ -159,7 +159,7 @@ Returns the contributors array and legacy compatibility aliases.
 | src/lib/statsProvider.tsx | Replaces client-side scraping pipeline with backend fetch + mapping into existing context state. |
 | src/services/githubService.ts | Removes org stats scraping/aggregation methods that are no longer used by the frontend. |
 
-<img width="1899" height="889" alt="image" src="https://github.com/user-attachments/assets/45a06049-b0d2-4a7d-9773-6a89c867279a" />
+<img width="1099" height="489" alt="image" src="https://github.com/user-attachments/assets/45a06049-b0d2-4a7d-9773-6a89c867279a" />
 ## Scope of Changes
 
 ## Backend (`recodehive/leaderboard`)
