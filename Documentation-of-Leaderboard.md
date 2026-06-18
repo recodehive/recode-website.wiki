@@ -1,5 +1,11 @@
 How it's implemented:
 
+Backend and client --> 
+
+Implementation: Railway Host with backend leaderboard main branch, 
+
+runs cron job to save API
+
 Leaderboard backend PR: https://github.com/recodehive/leaderboard/pull/1
 
 Leaderboard backend: https://github.com/recodehive/leaderboard
@@ -110,5 +116,8 @@ Returns the contributors array and legacy compatibility aliases.
 | docusaurus.config.ts | Adds `backendApiUrl` to browser-exposed config; (still) exposes `gitToken` via `customFields`. |
 | src/lib/statsProvider.tsx | Replaces client-side scraping pipeline with backend fetch + mapping into existing context state. |
 | src/services/githubService.ts | Removes org stats scraping/aggregation methods that are no longer used by the frontend. |
+
+<img width="1218" height="755" alt="image" src="https://github.com/user-attachments/assets/f42bb5ba-a513-4d9c-b9b0-248a392ddaa3" />
+<img width="964" height="784" alt="image" src="https://github.com/user-attachments/assets/2b17dfed-cb6e-4c29-81b6-822c52eb825b" />
 
 
