@@ -1,6 +1,6 @@
 How it's implemented:
 
-Backend and client --> 
+Backend and client --> Every 2 Hour Cron Jobs run
 
 Implementation: Railway Host with backend leaderboard main branch, 
 
